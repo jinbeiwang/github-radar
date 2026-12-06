@@ -3,13 +3,6 @@
     "stablyai/orca": {
       "weeks": [
         {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 46175,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
           "issue": 2,
           "date": "2026-08-23",
           "stars": 51338,
@@ -113,6 +106,13 @@
           "stars": 144377,
           "rank": 1,
           "weeklyGain": 11967
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 159229,
+          "rank": 1,
+          "weeklyGain": 14852
         }
       ]
     },
@@ -166,166 +166,29 @@
           "stars": 482729,
           "rank": 2,
           "weeklyGain": 9400
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 490889,
+          "rank": 2,
+          "weeklyGain": 8160
         }
       ]
     },
-    "Ebony-Vinyl/dsh-our-free-model": {
+    "pingdotgg/t3code": {
       "weeks": [
         {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 65864,
-          "rank": 2,
-          "weeklyGain": 10775
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 75140,
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 90655,
           "rank": 3,
-          "weeklyGain": 9276
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 83539,
-          "rank": 2,
-          "weeklyGain": 8399
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 90298,
-          "rank": 3,
-          "weeklyGain": 6759
-        }
-      ]
-    },
-    "firecrawl/firecrawl": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 167846,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 171020,
-          "rank": 11,
-          "weeklyGain": 3174
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 174202,
-          "rank": 9,
-          "weeklyGain": 3182
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 177006,
-          "rank": 7,
-          "weeklyGain": 2804
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 179662,
-          "rank": 9,
-          "weeklyGain": 2656
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 182377,
-          "rank": 12,
-          "weeklyGain": 2715
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 185266,
-          "rank": 9,
-          "weeklyGain": 2889
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 188385,
-          "rank": 8,
-          "weeklyGain": 3119
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 190309,
-          "rank": 16,
-          "weeklyGain": 1924
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 192572,
-          "rank": 25,
-          "weeklyGain": 2263
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 195095,
-          "rank": 23,
-          "weeklyGain": 2523
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 197515,
-          "rank": 25,
-          "weeklyGain": 2420
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 199625,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 201903,
-          "rank": 19,
-          "weeklyGain": 2278
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 206532,
-          "rank": 8,
-          "weeklyGain": 4629
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 212593,
-          "rank": 4,
-          "weeklyGain": 6061
+          "weeklyGain": 7274
         }
       ]
     },
     "mattpocock/skills": {
       "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 217829,
-          "rank": 13,
-          "weeklyGain": 0
-        },
         {
           "issue": 1,
           "date": "2026-08-16",
@@ -430,68 +293,173 @@
           "stars": 335157,
           "rank": 5,
           "weeklyGain": 5122
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 340874,
+          "rank": 4,
+          "weeklyGain": 5717
         }
       ]
     },
-    "mvanhorn/last30days-skill": {
+    "firecrawl/firecrawl": {
       "weeks": [
         {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 77116,
-          "rank": 6,
-          "weeklyGain": 4809
-        }
-      ]
-    },
-    "heygen-com/hyperframes": {
-      "weeks": [
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 171020,
+          "rank": 11,
+          "weeklyGain": 3174
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 174202,
+          "rank": 9,
+          "weeklyGain": 3182
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 177006,
+          "rank": 7,
+          "weeklyGain": 2804
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 179662,
+          "rank": 9,
+          "weeklyGain": 2656
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 182377,
+          "rank": 12,
+          "weeklyGain": 2715
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 185266,
+          "rank": 9,
+          "weeklyGain": 2889
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 188385,
+          "rank": 8,
+          "weeklyGain": 3119
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 190309,
+          "rank": 16,
+          "weeklyGain": 1924
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 192572,
+          "rank": 25,
+          "weeklyGain": 2263
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 195095,
+          "rank": 23,
+          "weeklyGain": 2523
+        },
         {
           "issue": 12,
           "date": "2026-11-01",
-          "stars": 76758,
-          "rank": 13,
-          "weeklyGain": 5097
+          "stars": 197515,
+          "rank": 25,
+          "weeklyGain": 2420
         },
         {
           "issue": 13,
           "date": "2026-11-08",
-          "stars": 80752,
-          "rank": 15,
-          "weeklyGain": 3994
+          "stars": 199625,
+          "rank": 0,
+          "weeklyGain": 0
         },
         {
           "issue": 14,
           "date": "2026-11-15",
-          "stars": 84498,
-          "rank": 12,
-          "weeklyGain": 3746
+          "stars": 201903,
+          "rank": 19,
+          "weeklyGain": 2278
         },
         {
           "issue": 15,
           "date": "2026-11-22",
-          "stars": 88000,
-          "rank": 15,
-          "weeklyGain": 3502
+          "stars": 206532,
+          "rank": 8,
+          "weeklyGain": 4629
         },
         {
           "issue": 16,
           "date": "2026-11-29",
-          "stars": 92355,
-          "rank": 7,
-          "weeklyGain": 4355
+          "stars": 212593,
+          "rank": 4,
+          "weeklyGain": 6061
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 217396,
+          "rank": 5,
+          "weeklyGain": 4803
+        }
+      ]
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "weeks": [
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 65864,
+          "rank": 2,
+          "weeklyGain": 10775
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 75140,
+          "rank": 3,
+          "weeklyGain": 9276
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 83539,
+          "rank": 2,
+          "weeklyGain": 8399
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 90298,
+          "rank": 3,
+          "weeklyGain": 6759
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 95084,
+          "rank": 6,
+          "weeklyGain": 4786
         }
       ]
     },
     "affaan-m/ECC": {
       "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 240321,
-          "rank": 11,
-          "weeklyGain": 0
-        },
         {
           "issue": 2,
           "date": "2026-08-23",
@@ -596,6 +564,88 @@
           "stars": 312709,
           "rank": 8,
           "weeklyGain": 4117
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 317352,
+          "rank": 7,
+          "weeklyGain": 4643
+        }
+      ]
+    },
+    "cathrynlavery/diagram-design": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 79732,
+          "rank": 8,
+          "weeklyGain": 4546
+        }
+      ]
+    },
+    "mvanhorn/last30days-skill": {
+      "weeks": [
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 77116,
+          "rank": 6,
+          "weeklyGain": 4809
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 81234,
+          "rank": 9,
+          "weeklyGain": 4118
+        }
+      ]
+    },
+    "heygen-com/hyperframes": {
+      "weeks": [
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 76758,
+          "rank": 13,
+          "weeklyGain": 5097
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 80752,
+          "rank": 15,
+          "weeklyGain": 3994
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 84498,
+          "rank": 12,
+          "weeklyGain": 3746
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 88000,
+          "rank": 15,
+          "weeklyGain": 3502
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 92355,
+          "rank": 7,
+          "weeklyGain": 4355
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 96450,
+          "rank": 10,
+          "weeklyGain": 4095
         }
       ]
     },
@@ -698,243 +748,13 @@
           "stars": 118733,
           "rank": 9,
           "weeklyGain": 3996
-        }
-      ]
-    },
-    "debpalash/VoiceStudio": {
-      "weeks": [
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 85397,
-          "rank": 2,
-          "weeklyGain": 11507
         },
         {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 97235,
-          "rank": 3,
-          "weeklyGain": 11838
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 104273,
-          "rank": 7,
-          "weeklyGain": 7038
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 110954,
-          "rank": 4,
-          "weeklyGain": 6681
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 116191,
-          "rank": 6,
-          "weeklyGain": 5237
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 120065,
-          "rank": 10,
-          "weeklyGain": 3874
-        }
-      ]
-    },
-    "toeverything/AFFiNE": {
-      "weeks": [
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 76517,
-          "rank": 21,
-          "weeklyGain": 1974
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 80087,
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 122743,
           "rank": 11,
-          "weeklyGain": 3570
-        }
-      ]
-    },
-    "sherlock-project/sherlock": {
-      "weeks": [
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 101469,
-          "rank": 10,
-          "weeklyGain": 6112
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 112040,
-          "rank": 2,
-          "weeklyGain": 10571
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 115648,
-          "rank": 13,
-          "weeklyGain": 3608
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 119083,
-          "rank": 12,
-          "weeklyGain": 3435
-        }
-      ]
-    },
-    "boykopovar/AnyPS5": {
-      "weeks": [
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 48013,
-          "rank": 7,
-          "weeklyGain": 5838
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 59874,
-          "rank": 4,
-          "weeklyGain": 5846
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 63194,
-          "rank": 13,
-          "weeklyGain": 3320
-        }
-      ]
-    },
-    "deepseek-ai/deepseek-harness": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 117979,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 185493,
-          "rank": 1,
-          "weeklyGain": 67526
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 203942,
-          "rank": 1,
-          "weeklyGain": 18449
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 213433,
-          "rank": 2,
-          "weeklyGain": 9491
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 221929,
-          "rank": 1,
-          "weeklyGain": 8496
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 230596,
-          "rank": 1,
-          "weeklyGain": 8667
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 237224,
-          "rank": 2,
-          "weeklyGain": 6628
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 243113,
-          "rank": 2,
-          "weeklyGain": 5889
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 247256,
-          "rank": 6,
-          "weeklyGain": 4143
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 252507,
-          "rank": 8,
-          "weeklyGain": 5251
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 260840,
-          "rank": 4,
-          "weeklyGain": 8333
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 267854,
-          "rank": 4,
-          "weeklyGain": 7014
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 276060,
-          "rank": 4,
-          "weeklyGain": 8206
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 281357,
-          "rank": 8,
-          "weeklyGain": 5297
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 285312,
-          "rank": 10,
-          "weeklyGain": 3955
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 288621,
-          "rank": 14,
-          "weeklyGain": 3309
+          "weeklyGain": 4010
         }
       ]
     },
@@ -1044,6 +864,387 @@
           "stars": 155738,
           "rank": 15,
           "weeklyGain": 3094
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 159672,
+          "rank": 12,
+          "weeklyGain": 3934
+        }
+      ]
+    },
+    "debpalash/VoiceStudio": {
+      "weeks": [
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 85397,
+          "rank": 2,
+          "weeklyGain": 11507
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 97235,
+          "rank": 3,
+          "weeklyGain": 11838
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 104273,
+          "rank": 7,
+          "weeklyGain": 7038
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 110954,
+          "rank": 4,
+          "weeklyGain": 6681
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 116191,
+          "rank": 6,
+          "weeklyGain": 5237
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 120065,
+          "rank": 10,
+          "weeklyGain": 3874
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 123783,
+          "rank": 13,
+          "weeklyGain": 3718
+        }
+      ]
+    },
+    "Alishahryar1/free-claude-code": {
+      "weeks": [
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 72562,
+          "rank": 18,
+          "weeklyGain": 2192
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 77624,
+          "rank": 14,
+          "weeklyGain": 3612
+        }
+      ]
+    },
+    "Niko1221/Strata": {
+      "weeks": [
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 41714,
+          "rank": 13,
+          "weeklyGain": 4406
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 44327,
+          "rank": 16,
+          "weeklyGain": 2613
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 46682,
+          "rank": 17,
+          "weeklyGain": 2355
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 49091,
+          "rank": 20,
+          "weeklyGain": 2409
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 52573,
+          "rank": 15,
+          "weeklyGain": 3482
+        }
+      ]
+    },
+    "Leonxlnx/taste-skill": {
+      "weeks": [
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 82271,
+          "rank": 11,
+          "weeklyGain": 2894
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 90463,
+          "rank": 18,
+          "weeklyGain": 1854
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 98565,
+          "rank": 9,
+          "weeklyGain": 4024
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 102149,
+          "rank": 15,
+          "weeklyGain": 3584
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 107341,
+          "rank": 12,
+          "weeklyGain": 5192
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 111800,
+          "rank": 12,
+          "weeklyGain": 4459
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 122808,
+          "rank": 17,
+          "weeklyGain": 2919
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 126196,
+          "rank": 16,
+          "weeklyGain": 3388
+        }
+      ]
+    },
+    "tt-a1i/archify": {
+      "weeks": [
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 67766,
+          "rank": 2,
+          "weeklyGain": 7724
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 72432,
+          "rank": 5,
+          "weeklyGain": 4666
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 76896,
+          "rank": 5,
+          "weeklyGain": 4464
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 81821,
+          "rank": 3,
+          "weeklyGain": 4925
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 85044,
+          "rank": 13,
+          "weeklyGain": 3223
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 88883,
+          "rank": 13,
+          "weeklyGain": 3839
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 92239,
+          "rank": 15,
+          "weeklyGain": 3356
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 94580,
+          "rank": 25,
+          "weeklyGain": 2341
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 96538,
+          "rank": 25,
+          "weeklyGain": 1958
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 98686,
+          "rank": 20,
+          "weeklyGain": 2148
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 101336,
+          "rank": 18,
+          "weeklyGain": 2650
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 104158,
+          "rank": 17,
+          "weeklyGain": 2822
+        }
+      ]
+    },
+    "deepseek-ai/deepseek-harness": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 185493,
+          "rank": 1,
+          "weeklyGain": 67526
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 203942,
+          "rank": 1,
+          "weeklyGain": 18449
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 213433,
+          "rank": 2,
+          "weeklyGain": 9491
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 221929,
+          "rank": 1,
+          "weeklyGain": 8496
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 230596,
+          "rank": 1,
+          "weeklyGain": 8667
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 237224,
+          "rank": 2,
+          "weeklyGain": 6628
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 243113,
+          "rank": 2,
+          "weeklyGain": 5889
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 247256,
+          "rank": 6,
+          "weeklyGain": 4143
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 252507,
+          "rank": 8,
+          "weeklyGain": 5251
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 260840,
+          "rank": 4,
+          "weeklyGain": 8333
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 267854,
+          "rank": 4,
+          "weeklyGain": 7014
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 276060,
+          "rank": 4,
+          "weeklyGain": 8206
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 281357,
+          "rank": 8,
+          "weeklyGain": 5297
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 285312,
+          "rank": 10,
+          "weeklyGain": 3955
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 288621,
+          "rank": 14,
+          "weeklyGain": 3309
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 291427,
+          "rank": 18,
+          "weeklyGain": 2806
         }
       ]
     },
@@ -1146,243 +1347,77 @@
           "stars": 154777,
           "rank": 16,
           "weeklyGain": 3012
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 157583,
+          "rank": 19,
+          "weeklyGain": 2806
         }
       ]
     },
-    "Leonxlnx/taste-skill": {
+    "toeverything/AFFiNE": {
       "weeks": [
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 82271,
-          "rank": 11,
-          "weeklyGain": 2894
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 90463,
-          "rank": 18,
-          "weeklyGain": 1854
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 98565,
-          "rank": 9,
-          "weeklyGain": 4024
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 102149,
-          "rank": 15,
-          "weeklyGain": 3584
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 107341,
-          "rank": 12,
-          "weeklyGain": 5192
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 111800,
-          "rank": 12,
-          "weeklyGain": 4459
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 122808,
-          "rank": 17,
-          "weeklyGain": 2919
-        }
-      ]
-    },
-    "tt-a1i/archify": {
-      "weeks": [
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 67766,
-          "rank": 2,
-          "weeklyGain": 7724
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 72432,
-          "rank": 5,
-          "weeklyGain": 4666
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 76896,
-          "rank": 5,
-          "weeklyGain": 4464
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 81821,
-          "rank": 3,
-          "weeklyGain": 4925
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 85044,
-          "rank": 13,
-          "weeklyGain": 3223
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 88883,
-          "rank": 13,
-          "weeklyGain": 3839
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 92239,
-          "rank": 15,
-          "weeklyGain": 3356
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 94580,
-          "rank": 25,
-          "weeklyGain": 2341
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 96538,
-          "rank": 25,
-          "weeklyGain": 1958
-        },
         {
           "issue": 15,
           "date": "2026-11-22",
-          "stars": 98686,
-          "rank": 20,
-          "weeklyGain": 2148
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 101336,
-          "rank": 18,
-          "weeklyGain": 2650
-        }
-      ]
-    },
-    "LadybirdBrowser/ladybird": {
-      "weeks": [
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 69881,
-          "rank": 19,
-          "weeklyGain": 2613
-        }
-      ]
-    },
-    "Niko1221/Strata": {
-      "weeks": [
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 41714,
-          "rank": 13,
-          "weeklyGain": 4406
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 44327,
-          "rank": 16,
-          "weeklyGain": 2613
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 46682,
-          "rank": 17,
-          "weeklyGain": 2355
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 49091,
-          "rank": 20,
-          "weeklyGain": 2409
-        }
-      ]
-    },
-    "paperclipai/paperclip": {
-      "weeks": [
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 88123,
-          "rank": 1,
-          "weeklyGain": 7023
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 96881,
-          "rank": 1,
-          "weeklyGain": 8758
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 99974,
-          "rank": 11,
-          "weeklyGain": 3093
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 103785,
-          "rank": 10,
-          "weeklyGain": 3811
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 107067,
-          "rank": 16,
-          "weeklyGain": 3282
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 109653,
-          "rank": 19,
-          "weeklyGain": 2586
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 112137,
-          "rank": 23,
-          "weeklyGain": 2484
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 118054,
+          "stars": 76517,
           "rank": 21,
-          "weeklyGain": 2266
+          "weeklyGain": 1974
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 80087,
+          "rank": 11,
+          "weeklyGain": 3570
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 82501,
+          "rank": 20,
+          "weeklyGain": 2414
+        }
+      ]
+    },
+    "sherlock-project/sherlock": {
+      "weeks": [
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 101469,
+          "rank": 10,
+          "weeklyGain": 6112
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 112040,
+          "rank": 2,
+          "weeklyGain": 10571
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 115648,
+          "rank": 13,
+          "weeklyGain": 3608
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 119083,
+          "rank": 12,
+          "weeklyGain": 3435
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 121473,
+          "rank": 21,
+          "weeklyGain": 2390
         }
       ]
     },
@@ -1478,6 +1513,2284 @@
           "stars": 341558,
           "rank": 22,
           "weeklyGain": 2164
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 343621,
+          "rank": 22,
+          "weeklyGain": 2063
+        }
+      ]
+    },
+    "addyosmani/agent-skills": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 89136,
+          "rank": 24,
+          "weeklyGain": 1609
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 90831,
+          "rank": 18,
+          "weeklyGain": 1695
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 92489,
+          "rank": 17,
+          "weeklyGain": 1658
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 97293,
+          "rank": 7,
+          "weeklyGain": 3502
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 99346,
+          "rank": 14,
+          "weeklyGain": 2053
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 100947,
+          "rank": 21,
+          "weeklyGain": 1601
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 104636,
+          "rank": 8,
+          "weeklyGain": 3689
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 107952,
+          "rank": 12,
+          "weeklyGain": 3316
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 119661,
+          "rank": 22,
+          "weeklyGain": 1947
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 122960,
+          "rank": 23,
+          "weeklyGain": 1808
+        }
+      ]
+    },
+    "yt-dlp/yt-dlp": {
+      "weeks": [
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 184677,
+          "rank": 21,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 186323,
+          "rank": 22,
+          "weeklyGain": 1646
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 187822,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 192218,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 196786,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 201692,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 204337,
+          "rank": 18,
+          "weeklyGain": 2645
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 206096,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 207946,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 209792,
+          "rank": 25,
+          "weeklyGain": 1846
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 211518,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 213318,
+          "rank": 24,
+          "weeklyGain": 1800
+        }
+      ]
+    },
+    "paperclipai/paperclip": {
+      "weeks": [
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 88123,
+          "rank": 1,
+          "weeklyGain": 7023
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 96881,
+          "rank": 1,
+          "weeklyGain": 8758
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 99974,
+          "rank": 11,
+          "weeklyGain": 3093
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 103785,
+          "rank": 10,
+          "weeklyGain": 3811
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 107067,
+          "rank": 16,
+          "weeklyGain": 3282
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 109653,
+          "rank": 19,
+          "weeklyGain": 2586
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 112137,
+          "rank": 23,
+          "weeklyGain": 2484
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 118054,
+          "rank": 21,
+          "weeklyGain": 2266
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 119848,
+          "rank": 25,
+          "weeklyGain": 1794
+        }
+      ]
+    },
+    "NousResearch/hermes-agent": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 234436,
+          "rank": 10,
+          "weeklyGain": 3295
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 238264,
+          "rank": 6,
+          "weeklyGain": 3828
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 242139,
+          "rank": 4,
+          "weeklyGain": 3875
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 244980,
+          "rank": 7,
+          "weeklyGain": 2841
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 247277,
+          "rank": 14,
+          "weeklyGain": 2297
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 249320,
+          "rank": 15,
+          "weeklyGain": 2043
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 251055,
+          "rank": 16,
+          "weeklyGain": 1735
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 252655,
+          "rank": 21,
+          "weeklyGain": 1600
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 254769,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 256887,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 259316,
+          "rank": 24,
+          "weeklyGain": 2429
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 261593,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 263510,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 265295,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 266877,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 268660,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "anomalyco/opencode": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 200392,
+          "rank": 14,
+          "weeklyGain": 2552
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 202463,
+          "rank": 16,
+          "weeklyGain": 2071
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 204826,
+          "rank": 10,
+          "weeklyGain": 2363
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 206989,
+          "rank": 13,
+          "weeklyGain": 2163
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 208723,
+          "rank": 22,
+          "weeklyGain": 1734
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 210305,
+          "rank": 22,
+          "weeklyGain": 1582
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 211672,
+          "rank": 24,
+          "weeklyGain": 1367
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 212628,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 215731,
+          "rank": 15,
+          "weeklyGain": 3104
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 221284,
+          "rank": 9,
+          "weeklyGain": 5553
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 223698,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 225373,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 226952,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 228495,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 229900,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 231326,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "anthropics/skills": {
+      "weeks": [
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 169435,
+          "rank": 25,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 169438,
+          "rank": 25,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 169447,
+          "rank": 25,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 169581,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 171049,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 174673,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 176031,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 178591,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 179574,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 180406,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 186061,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 189050,
+          "rank": 21,
+          "weeklyGain": 2989
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 194911,
+          "rank": 7,
+          "weeklyGain": 5861
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 198710,
+          "rank": 11,
+          "weeklyGain": 3799
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 204936,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "ollama/ollama": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 179221,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 179766,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 180265,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 180772,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 181291,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 181797,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 182150,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 182710,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 183680,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 184687,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 185525,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 186319,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 187018,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 187838,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 188466,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 189324,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 186781,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 187002,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 187165,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 187293,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 187453,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 187585,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 187647,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 187516,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 187634,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 187737,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 187851,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 187937,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 188031,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 188129,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 188217,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 188304,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "f/prompts.chat": {
+      "weeks": [
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 167140,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 167141,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 167231,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 167773,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 168193,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 169440,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 170184,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 171983,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 172551,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 173279,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 174448,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 176364,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 177467,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 178230,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 178831,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 179347,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "msitarzewski/agency-agents": {
+      "weeks": [
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 150297,
+          "rank": 24,
+          "weeklyGain": 1383
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 151986,
+          "rank": 20,
+          "weeklyGain": 1689
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 156164,
+          "rank": 25,
+          "weeklyGain": 1354
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 158897,
+          "rank": 13,
+          "weeklyGain": 2733
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 163786,
+          "rank": 20,
+          "weeklyGain": 2808
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 173322,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "huggingface/transformers": {
+      "weeks": [
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 164092,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 1,
+          "date": "2026-08-16",
+          "stars": 164125,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 164349,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 164625,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 164853,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 165235,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 166428,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 166710,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 166939,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 167468,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 167804,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 168119,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 168997,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 169351,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 169353,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 169675,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "langgenius/dify": {
+      "weeks": [
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 155565,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 156543,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 157303,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 157805,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 162503,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "ohmyzsh/ohmyzsh": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 189316,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 189451,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 189571,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 189703,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 189837,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 189957,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 190130,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 190086,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 190061,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 190153,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 190278,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 190364,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 190648,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 190791,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 190881,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 191171,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "microsoft/PowerToys": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 137973,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 138217,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 138443,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 138587,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 138851,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 139047,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 139208,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 139178,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 139441,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 139861,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 140371,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 140713,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 141000,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 141283,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 141532,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 141834,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "excalidraw/excalidraw": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 130238,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 130790,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 131226,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 131701,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 132483,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 133043,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 133475,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 133632,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 134081,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 134510,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 134962,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 135318,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 135705,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 136101,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 136484,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 136974,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "rtk-ai/rtk": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 77089,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 77863,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 78989,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 80120,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 81071,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 81788,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 82333,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 82922,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 83808,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 84500,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 85173,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 85864,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 86611,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 87455,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 88167,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 88929,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "junegunn/fzf": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 82614,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 82726,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 82835,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 82952,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 83145,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 83267,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 83371,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 83544,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 83626,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 83773,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 83894,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 84070,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 84206,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 84333,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 84634,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 84876,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "ayghri/i-have-adhd": {
+      "weeks": [
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 48915,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 56370,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 58635,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 62962,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 64787,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 49587,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 50180,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 51093,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 51780,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 52343,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 52649,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 52935,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 53257,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 53751,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 54098,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 54593,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 54951,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 56544,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 58751,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 59764,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 61165,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "hesreallyhim/awesome-claude-code": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 52833,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 53209,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 53575,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 53954,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 54335,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 54664,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 55040,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 55416,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 55922,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 56463,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 57010,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 57509,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 58039,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 58562,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 59035,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 59479,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "herdrdev/herdr": {
+      "weeks": [
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 44563,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 47216,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 49235,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 52257,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 54393,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "CherryHQ/cherry-studio": {
+      "weeks": [
+        {
+          "issue": 2,
+          "date": "2026-08-23",
+          "stars": 50927,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 3,
+          "date": "2026-08-30",
+          "stars": 51250,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 4,
+          "date": "2026-09-06",
+          "stars": 51500,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 5,
+          "date": "2026-09-13",
+          "stars": 51743,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 6,
+          "date": "2026-09-20",
+          "stars": 52009,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 7,
+          "date": "2026-09-27",
+          "stars": 52177,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 8,
+          "date": "2026-10-04",
+          "stars": 52355,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 9,
+          "date": "2026-10-11",
+          "stars": 52530,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 10,
+          "date": "2026-10-18",
+          "stars": 52722,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 52957,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 12,
+          "date": "2026-11-01",
+          "stars": 53152,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 13,
+          "date": "2026-11-08",
+          "stars": 53331,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 14,
+          "date": "2026-11-15",
+          "stars": 53532,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 53739,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 53963,
+          "rank": 0,
+          "weeklyGain": 0
+        },
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 54174,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "wrong-nebula/forma": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 10613,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "mxhm11cr/WSM": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 4006,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "gamingwithhomie/larp": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 3728,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "openai/mcpfs": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 2171,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "luka0x12/Lyra": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 1679,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "rinbayconra1977/mit-institute-free-ai-api": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 1330,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "okimesem1983/blender-ai-mcp-addon": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 1312,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "paipiange/uncensored-nsfw-ai-zh": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 1276,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 1228,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "EchoStretch/kstuff-ng": {
+      "weeks": [
+        {
+          "issue": 17,
+          "date": "2026-12-06",
+          "stars": 1198,
+          "rank": 0,
+          "weeklyGain": 0
+        }
+      ]
+    },
+    "boykopovar/AnyPS5": {
+      "weeks": [
+        {
+          "issue": 11,
+          "date": "2026-10-25",
+          "stars": 48013,
+          "rank": 7,
+          "weeklyGain": 5838
+        },
+        {
+          "issue": 15,
+          "date": "2026-11-22",
+          "stars": 59874,
+          "rank": 4,
+          "weeklyGain": 5846
+        },
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 63194,
+          "rank": 13,
+          "weeklyGain": 3320
+        }
+      ]
+    },
+    "LadybirdBrowser/ladybird": {
+      "weeks": [
+        {
+          "issue": 16,
+          "date": "2026-11-29",
+          "stars": 69881,
+          "rank": 19,
+          "weeklyGain": 2613
         }
       ]
     },
@@ -1700,238 +4013,6 @@
         }
       ]
     },
-    "NousResearch/hermes-agent": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 231141,
-          "rank": 12,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 234436,
-          "rank": 10,
-          "weeklyGain": 3295
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 238264,
-          "rank": 6,
-          "weeklyGain": 3828
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 242139,
-          "rank": 4,
-          "weeklyGain": 3875
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 244980,
-          "rank": 7,
-          "weeklyGain": 2841
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 247277,
-          "rank": 14,
-          "weeklyGain": 2297
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 249320,
-          "rank": 15,
-          "weeklyGain": 2043
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 251055,
-          "rank": 16,
-          "weeklyGain": 1735
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 252655,
-          "rank": 21,
-          "weeklyGain": 1600
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 254769,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 256887,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 259316,
-          "rank": 24,
-          "weeklyGain": 2429
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 261593,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 263510,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 265295,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 266877,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "anomalyco/opencode": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 197840,
-          "rank": 15,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 200392,
-          "rank": 14,
-          "weeklyGain": 2552
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 202463,
-          "rank": 16,
-          "weeklyGain": 2071
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 204826,
-          "rank": 10,
-          "weeklyGain": 2363
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 206989,
-          "rank": 13,
-          "weeklyGain": 2163
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 208723,
-          "rank": 22,
-          "weeklyGain": 1734
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 210305,
-          "rank": 22,
-          "weeklyGain": 1582
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 211672,
-          "rank": 24,
-          "weeklyGain": 1367
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 212628,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 215731,
-          "rank": 15,
-          "weeklyGain": 3104
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 221284,
-          "rank": 9,
-          "weeklyGain": 5553
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 223698,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 225373,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 226952,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 228495,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 229900,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
     "ultraworkers/claw-code": {
       "weeks": [
         {
@@ -1978,667 +4059,6 @@
         }
       ]
     },
-    "ollama/ollama": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 178622,
-          "rank": 23,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 179221,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 179766,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 180265,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 180772,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 181291,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 181797,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 182150,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 182710,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 183680,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 184687,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 185525,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 186319,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 187018,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 187838,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 188466,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "Significant-Gravitas/AutoGPT": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 186627,
-          "rank": 20,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 186781,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 187002,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 187165,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 187293,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 187453,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 187585,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 187647,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 187516,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 187634,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 187737,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 187851,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 187937,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 188031,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 188129,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 188217,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "f/prompts.chat": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 167140,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 167140,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 167141,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 167231,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 167773,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 168193,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 169440,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 170184,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 171983,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 172551,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 173279,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 174448,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 176364,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 177467,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 178230,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 178831,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "huggingface/transformers": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 164089,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 164092,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 164125,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 164349,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 164625,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 164853,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 165235,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 166428,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 166710,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 166939,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 167468,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 167804,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 168119,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 168997,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 169351,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 169353,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "yt-dlp/yt-dlp": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 184677,
-          "rank": 21,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 186323,
-          "rank": 22,
-          "weeklyGain": 1646
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 187822,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 192218,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 196786,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 201692,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 204337,
-          "rank": 18,
-          "weeklyGain": 2645
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 206096,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 207946,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 209792,
-          "rank": 25,
-          "weeklyGain": 1846
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 211518,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "ohmyzsh/ohmyzsh": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 189220,
-          "rank": 18,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 189316,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 189451,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 189571,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 189703,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 189837,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 189957,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 190130,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 190086,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 190061,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 190153,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 190278,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 190364,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 190648,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 190791,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 190881,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
     "ytdl-org/youtube-dl": {
       "weeks": [
         {
@@ -2659,850 +4079,6 @@
           "issue": 16,
           "date": "2026-11-29",
           "stars": 141690,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "microsoft/PowerToys": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 137791,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 137973,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 138217,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 138443,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 138587,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 138851,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 139047,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 139208,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 139178,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 139441,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 139861,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 140371,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 140713,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 141000,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 141283,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 141532,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "excalidraw/excalidraw": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 129698,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 130238,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 130790,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 131226,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 131701,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 132483,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 133043,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 133475,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 133632,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 134081,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 134510,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 134962,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 135318,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 135705,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 136101,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 136484,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "rtk-ai/rtk": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 76247,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 77089,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 77863,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 78989,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 80120,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 81071,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 81788,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 82333,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 82922,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 83808,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 84500,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 85173,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 85864,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 86611,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 87455,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 88167,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "junegunn/fzf": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 82546,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 82614,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 82726,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 82835,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 82952,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 83145,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 83267,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 83371,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 83544,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 83626,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 83773,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 83894,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 84070,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 84206,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 84333,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 84634,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "ayghri/i-have-adhd": {
-      "weeks": [
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 48915,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 56370,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 58635,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 62962,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "ChromeDevTools/chrome-devtools-mcp": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 49230,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 49587,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 50180,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 51093,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 51780,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 52343,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 52649,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 52935,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 53257,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 53751,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 54098,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 54593,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 54951,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 56544,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 58751,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 59764,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "hesreallyhim/awesome-claude-code": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 52390,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 52833,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 53209,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 53575,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 53954,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 54335,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 54664,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 55040,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 55416,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 55922,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 56463,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 57010,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 57509,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 58039,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 58562,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 59035,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "CherryHQ/cherry-studio": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 50524,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 50927,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 51250,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 51500,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 51743,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 52009,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 52177,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 52355,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 52530,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 52722,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 52957,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 53152,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 53331,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 53532,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 53739,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 16,
-          "date": "2026-11-29",
-          "stars": 53963,
           "rank": 0,
           "weeklyGain": 0
         }
@@ -3618,186 +4194,6 @@
         }
       ]
     },
-    "anthropics/skills": {
-      "weeks": [
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 169435,
-          "rank": 25,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 169438,
-          "rank": 25,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 169447,
-          "rank": 25,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 1,
-          "date": "2026-08-16",
-          "stars": 169581,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 171049,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 174673,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 176031,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 178591,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 179574,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 180406,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 186061,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 189050,
-          "rank": 21,
-          "weeklyGain": 2989
-        },
-        {
-          "issue": 14,
-          "date": "2026-11-15",
-          "stars": 194911,
-          "rank": 7,
-          "weeklyGain": 5861
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 198710,
-          "rank": 11,
-          "weeklyGain": 3799
-        }
-      ]
-    },
-    "Alishahryar1/free-claude-code": {
-      "weeks": [
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 72562,
-          "rank": 18,
-          "weeklyGain": 2192
-        }
-      ]
-    },
-    "addyosmani/agent-skills": {
-      "weeks": [
-        {
-          "issue": 2,
-          "date": "2026-08-23",
-          "stars": 89136,
-          "rank": 24,
-          "weeklyGain": 1609
-        },
-        {
-          "issue": 3,
-          "date": "2026-08-30",
-          "stars": 90831,
-          "rank": 18,
-          "weeklyGain": 1695
-        },
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 92489,
-          "rank": 17,
-          "weeklyGain": 1658
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 97293,
-          "rank": 7,
-          "weeklyGain": 3502
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 99346,
-          "rank": 14,
-          "weeklyGain": 2053
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 100947,
-          "rank": 21,
-          "weeklyGain": 1601
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 104636,
-          "rank": 8,
-          "weeklyGain": 3689
-        },
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 107952,
-          "rank": 12,
-          "weeklyGain": 3316
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 119661,
-          "rank": 22,
-          "weeklyGain": 1947
-        }
-      ]
-    },
     "vercel-labs/agent-browser": {
       "weeks": [
         {
@@ -3875,38 +4271,6 @@
           "issue": 15,
           "date": "2026-11-22",
           "stars": 196601,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "herdrdev/herdr": {
-      "weeks": [
-        {
-          "issue": 10,
-          "date": "2026-10-18",
-          "stars": 44563,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 12,
-          "date": "2026-11-01",
-          "stars": 47216,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 13,
-          "date": "2026-11-08",
-          "stars": 49235,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 15,
-          "date": "2026-11-22",
-          "stars": 52257,
           "rank": 0,
           "weeklyGain": 0
         }
@@ -5011,45 +5375,6 @@
         }
       ]
     },
-    "msitarzewski/agency-agents": {
-      "weeks": [
-        {
-          "issue": 4,
-          "date": "2026-09-06",
-          "stars": 150297,
-          "rank": 24,
-          "weeklyGain": 1383
-        },
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 151986,
-          "rank": 20,
-          "weeklyGain": 1689
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 156164,
-          "rank": 25,
-          "weeklyGain": 1354
-        },
-        {
-          "issue": 9,
-          "date": "2026-10-11",
-          "stars": 158897,
-          "rank": 13,
-          "weeklyGain": 2733
-        },
-        {
-          "issue": 11,
-          "date": "2026-10-25",
-          "stars": 163786,
-          "rank": 20,
-          "weeklyGain": 2808
-        }
-      ]
-    },
     "farion1231/cc-switch": {
       "weeks": [
         {
@@ -5688,38 +6013,6 @@
           "issue": 8,
           "date": "2026-10-04",
           "stars": 159025,
-          "rank": 0,
-          "weeklyGain": 0
-        }
-      ]
-    },
-    "langgenius/dify": {
-      "weeks": [
-        {
-          "issue": 5,
-          "date": "2026-09-13",
-          "stars": 155565,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 6,
-          "date": "2026-09-20",
-          "stars": 156543,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 7,
-          "date": "2026-09-27",
-          "stars": 157303,
-          "rank": 0,
-          "weeklyGain": 0
-        },
-        {
-          "issue": 8,
-          "date": "2026-10-04",
-          "stars": 157805,
           "rank": 0,
           "weeklyGain": 0
         }

@@ -239,6 +239,21 @@
         "newEntries": 6,
         "droppedEntries": 6
       }
+    },
+    {
+      "issue": 17,
+      "date": "2026-12-06",
+      "file": "snapshots/2026-12-06.json",
+      "stats": {
+        "totalRepos": 54,
+        "totalStars": 6922095,
+        "weeklyStarGain": 105841,
+        "aiCount": 12,
+        "toolsCount": 12,
+        "languageCount": 11,
+        "newEntries": 5,
+        "droppedEntries": 5
+      }
     }
   ]
 }
